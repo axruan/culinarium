@@ -1,6 +1,6 @@
 # Decisions log
 
-Newest first. Add an entry when something is decided, in chat or in a coding session.
+Newest first. Add an entry when something is decided, in chat or in a coding session. Project context lives in [AGENTS.md](../AGENTS.md).
 
 ## Decided
 - **2026-12-18: Stack.** Expo (React Native, also web/PWA) + Spring Boot API + PostgreSQL. Chosen on fit and industry norms, not to force in AWS/Docker for learning's sake.
